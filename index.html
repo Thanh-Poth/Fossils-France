@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Carte gratuite des zones géologiquement favorables et des sites fossilifères connus en France métropolitaine." />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#1f3a3d" />
+    <title>Fossiles de France</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#sidebar">Aller aux réglages</a>
+    <header class="topbar">
+      <button type="button" class="icon-btn only-mobile" id="btn-menu" aria-controls="sidebar" aria-expanded="false" aria-label="Ouvrir les réglages">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      </button>
+      <h1 class="brand">
+        <svg aria-hidden="true" viewBox="0 0 32 32" class="brand-logo"><use href="#logo" /></svg>
+        <span>Fossiles de France</span>
+      </h1>
+      <div class="search" id="search"></div>
+      <div class="topbar-actions">
+        <button type="button" class="btn" id="btn-sheet">Fiche fossile</button>
+        <button type="button" class="btn" id="btn-about">Sources</button>
+        <button type="button" class="icon-btn" id="btn-theme" aria-label="Changer de thème">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar" aria-label="Réglages de la carte" tabindex="-1"></aside>
+      <main class="map-wrap" id="main">
+        <div id="map" role="region" aria-label="Carte des zones favorables et des sites fossilifères"></div>
+        <div class="loading" id="loading" role="status">Chargement des données…</div>
+        <div class="warning-strip" role="note">
+          <span aria-hidden="true">⚠</span>
+          <span>Collecte interdite en réserve naturelle · autorisation obligatoire sur terrain privé et en carrière · falaises : éboulements et marées.</span>
+          <button type="button" class="link-btn" id="btn-warnings">Tout lire</button>
+        </div>
+      </main>
+      <aside class="panel" id="panel" aria-label="Détails" hidden>
+        <button type="button" class="icon-btn panel-close" id="panel-close" aria-label="Fermer le panneau">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+        <div id="panel-content" class="panel-content" aria-live="polite"></div>
+      </aside>
+    </div>
+
+    <dialog id="dlg-warnings" aria-labelledby="dlg-warnings-title">
+      <h2 id="dlg-warnings-title">Avant de partir sur le terrain</h2>
+      <ul class="warnings">
+        <li><strong>Réserves naturelles géologiques et sites protégés :</strong> la collecte y est interdite (zones en rouge sur la carte). Les arrêtés de protection de géotope s'appliquent aussi.</li>
+        <li><strong>Propriété privée et carrières en activité :</strong> l'autorisation du propriétaire ou de l'exploitant est obligatoire. N'entrez jamais dans une carrière sans accord écrit.</li>
+        <li><strong>Falaises :</strong> risque d'éboulement, ne stationnez pas au pied. Sur le littoral, consultez l'horaire des marées : la mer montante peut vous couper la retraite.</li>
+        <li><strong>Données indicatives :</strong> le score est une estimation à partir de cartes et de bases de données publiques, pas une garantie de trouvaille.</li>
+        <li><strong>Découverte exceptionnelle :</strong> laissez-la en place et signalez-la à un muséum d'histoire naturelle ou à une université.</li>
+      </ul>
+      <form method="dialog"><button class="btn primary" value="ok">J'ai compris</button></form>
+    </dialog>
+
+    <dialog id="dlg-about" aria-labelledby="dlg-about-title">
+      <div id="about-content"></div>
+      <form method="dialog"><button class="btn primary" value="ok">Fermer</button></form>
+    </dialog>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="logo" viewBox="0 0 32 32">
+        <circle cx="16" cy="16" r="15" fill="#c98b3a" />
+        <path d="M16 16m-2 0a2 2 0 1 1 4 0a4 4 0 1 1-8 0a6 6 0 1 1 12 0a8 8 0 1 1-16 0a10 10 0 1 1 20 0" fill="none" stroke="#3b2414" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+    </svg>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

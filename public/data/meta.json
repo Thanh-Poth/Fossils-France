@@ -1,0 +1,66 @@
+{
+  "generated": "2026-10-30",
+  "departements": [
+    "04",
+    "12",
+    "14",
+    "17",
+    "33",
+    "34",
+    "37",
+    "42",
+    "46",
+    "49",
+    "59",
+    "60",
+    "62",
+    "64",
+    "71",
+    "75",
+    "76",
+    "77",
+    "78",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+  ],
+  "counts": {
+    "pbdb": 35069,
+    "gbif": 47148,
+    "sites": 16832,
+    "byType": {
+      "occurrence": 4908,
+      "carriere": 4691,
+      "paleo": 80,
+      "carriere_abandonnee": 431,
+      "falaise": 3035,
+      "affleurement": 43,
+      "inpg": 3644
+    },
+    "zones": 3051,
+    "protected": 426,
+    "favorable": {
+      "ammonites": 562,
+      "belemnites": 549,
+      "oursins": 520,
+      "brachiopodes": 735,
+      "trilobites": 139,
+      "requins": 335,
+      "poissons": 150,
+      "bivalves": 1096,
+      "gasteropodes": 688,
+      "nummulites": 160,
+      "crinoides": 414,
+      "coraux": 516,
+      "plantes": 217
+    }
+  },
+  "sources": {
+    "pbdb": "Paleobiology Database",
+    "gbif": "GBIF",
+    "osm": "OpenStreetMap",
+    "inpg": "Inventaire du patrimoine géologique (PatriNat)"
+  }
+}

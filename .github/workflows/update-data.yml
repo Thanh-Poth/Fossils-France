@@ -1,0 +1,45 @@
+name: Mise à jour des données
+
+on:
+  schedule:
+    - cron: '0 3 1 * *' # le 1er de chaque mois
+  workflow_dispatch:
+    inputs:
+      depts:
+        description: 'Départements (ex. 14,76) ou « all » pour toute la France'
+        default: ''
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Cache des téléchargements bruts
+        uses: actions/cache@v4
+        with:
+          path: .cache/charm50/zip
+          key: charm50-2019
+      - name: Préparation des données
+        run: |
+          ARGS="--refresh"
+          if [ -n "${{ github.event.inputs.depts }}" ]; then ARGS="$ARGS --depts=${{ github.event.inputs.depts }}"; fi
+          rm -rf .cache/geology
+          node scripts/all.ts $ARGS
+      - run: npm test
+      - name: Commit des données (identité du robot GitHub, aucune donnée personnelle)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data public/glyphs
+          git diff --cached --quiet || git commit -m "Mise à jour des données ouvertes"
+          git push

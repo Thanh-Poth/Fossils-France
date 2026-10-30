@@ -1,0 +1,365 @@
+{
+  "$comment": "Périodes en millions d'années (Ma). 'ranges' : intervalles d'abondance pondérés (0 à 1) utilisés par le score. 'env' : affinité au milieu de dépôt. 'lith' : affinité (0 à 1) à chaque classe de roche. 'keywords' : mots (sans accents, minuscules) qui, trouvés dans la légende de la carte géologique, signalent ce fossile.",
+  "fossils": [
+    {
+      "id": "ammonites",
+      "name": "Ammonites",
+      "color": "#8e44ad",
+      "taxon": {
+        "pbdb": "Ammonoidea",
+        "gbif": ["Ammonitida", "Phylloceratida", "Lytoceratida", "Ancyloceratida", "Ceratitida", "Goniatitida", "Clymeniida", "Agoniatitida", "Prolecanitida"]
+      },
+      "summary": "Céphalopodes marins à coquille spiralée et cloisonnée, disparus il y a 66 Ma.",
+      "description": "Les ammonites sont des mollusques céphalopodes marins, cousins des seiches et des nautiles. Leur coquille enroulée, divisée en loges par des cloisons, dessine sur le fossile des « lignes de suture » très découpées. Elles ont évolué si vite qu'elles servent à dater les couches (biostratigraphie). En France, elles abondent dans les marnes et calcaires du Jurassique et du Crétacé : Normandie, Quercy, Causses, Alpes-de-Haute-Provence, Charentes, Lorraine, Bourgogne.",
+      "ranges": [
+        { "from": 409, "to": 252, "weight": 0.35 },
+        { "from": 252, "to": 201.4, "weight": 0.55 },
+        { "from": 201.4, "to": 145, "weight": 1 },
+        { "from": 145, "to": 66, "weight": 0.95 }
+      ],
+      "periodText": "Dévonien → fin du Crétacé (409 à 66 Ma), apogée au Jurassique et au Crétacé",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "marne": 1, "argile": 0.85, "calcaire": 0.8, "schiste": 0.6, "craie": 0.5, "sable": 0.35, "gres": 0.35, "conglomerat": 0.15, "dolomie": 0.15, "silice": 0.1, "evaporite": 0.05, "charbon": 0.05, "falun": 0, "tuf": 0 },
+      "keywords": ["ammonit", "harpocera", "hildocera", "dactylioceras", "perisphinct"],
+      "rocks": "Marnes et calcaires marneux, argiles et nodules calcaires du Jurassique et du Crétacé ; schistes « carton » du Toarcien.",
+      "identification": [
+        "Coquille enroulée en spirale plane, parfois déroulée (hétéromorphes).",
+        "Lignes de suture très découpées (en « feuilles de persil ») visibles quand le test est dissous.",
+        "Côtes, tubercules ou carène décorent souvent le tour externe.",
+        "Ne pas confondre avec un gastéropode (spirale en 3D) ou un nautile (sutures simples)."
+      ],
+      "tools": ["Marteau de géologue léger", "Burin plat", "Lunettes de protection", "Loupe ×10", "Papier journal et boîtes pour emballer", "Pinceau souple"]
+    },
+    {
+      "id": "belemnites",
+      "name": "Bélemnites",
+      "color": "#c0392b",
+      "taxon": { "pbdb": "Belemnitida", "gbif": ["Belemnitida"] },
+      "summary": "Rostres en forme de balle de céphalopodes marins voisins des calmars.",
+      "description": "Les bélemnites étaient des céphalopodes ressemblant à des calmars. On retrouve surtout leur rostre, une pièce calcaire massive en forme de balle ou de cigare, à structure fibreuse rayonnante. Elles sont fréquentes dans les marnes du Jurassique (Lias, Callovien) et dans la craie du Crétacé supérieur.",
+      "ranges": [
+        { "from": 210, "to": 201.4, "weight": 0.3 },
+        { "from": 201.4, "to": 145, "weight": 1 },
+        { "from": 145, "to": 66, "weight": 0.85 }
+      ],
+      "periodText": "Fin du Trias → fin du Crétacé (210 à 66 Ma)",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "marne": 1, "argile": 0.85, "craie": 0.8, "calcaire": 0.75, "schiste": 0.5, "sable": 0.35, "gres": 0.3, "conglomerat": 0.2, "silice": 0.1, "dolomie": 0.1, "falun": 0, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["belemn"],
+      "rocks": "Marnes et argiles du Lias et du Jurassique moyen, craie à Belemnitella du Campanien.",
+      "identification": [
+        "Forme de balle allongée, pointue à une extrémité, de 2 à 15 cm.",
+        "Section ronde ; cassure montrant des fibres rayonnantes de calcite brillante.",
+        "Cavité conique (alvéole) à l'extrémité large."
+      ],
+      "tools": ["Pinceau et grattoir", "Loupe ×10", "Petit marteau", "Boîtes rembourrées"]
+    },
+    {
+      "id": "oursins",
+      "name": "Oursins",
+      "color": "#d35400",
+      "taxon": { "pbdb": "Echinoidea", "gbif": ["Echinoidea"] },
+      "summary": "Échinodermes à test calcaire et symétrie en cinq parties.",
+      "description": "Les oursins fossiles (échinides) conservent leur test calcaire formé de plaques, avec cinq zones ambulacraires en forme de pétales. Les oursins irréguliers (Micraster, Echinocorys) sont emblématiques de la craie du Bassin parisien ; les clypéastres géants caractérisent le Miocène méditerranéen.",
+      "ranges": [
+        { "from": 485, "to": 252, "weight": 0.2 },
+        { "from": 252, "to": 201.4, "weight": 0.3 },
+        { "from": 201.4, "to": 145, "weight": 0.8 },
+        { "from": 145, "to": 66, "weight": 1 },
+        { "from": 66, "to": 23, "weight": 0.8 },
+        { "from": 23, "to": 2.58, "weight": 0.8 },
+        { "from": 2.58, "to": 0, "weight": 0.2 }
+      ],
+      "periodText": "Ordovicien → actuel (485 Ma à aujourd'hui), très fréquents au Crétacé",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "craie": 1, "calcaire": 0.85, "marne": 0.8, "falun": 0.8, "sable": 0.6, "argile": 0.5, "gres": 0.4, "silice": 0.4, "conglomerat": 0.2, "schiste": 0.2, "dolomie": 0.2, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["oursin", "echinid", "micraster", "echinocorys", "clypeast", "spatang", "cidari"],
+      "rocks": "Craie du Crétacé supérieur, calcaires du Jurassique, faluns et molasses du Miocène.",
+      "identification": [
+        "Symétrie à cinq branches (« étoile » de pétales sur le dessus).",
+        "Test formé de petites plaques ; souvent conservé en silex dans la craie.",
+        "Les radioles (piquants) se trouvent souvent isolés."
+      ],
+      "tools": ["Marteau et burin pour la craie", "Pinceau", "Loupe ×10", "Lunettes de protection"]
+    },
+    {
+      "id": "brachiopodes",
+      "name": "Brachiopodes",
+      "color": "#16a085",
+      "taxon": { "pbdb": "Brachiopoda", "gbif": ["Brachiopoda"] },
+      "summary": "Animaux marins à deux valves inégales, très abondants au Paléozoïque.",
+      "description": "Les brachiopodes ressemblent à des bivalves mais leurs deux valves sont différentes (une ventrale, une dorsale), chacune symétrique par rapport à son plan médian. Térébratules et rhynchonelles abondent dans les calcaires jurassiques ; spirifers et productus caractérisent le Paléozoïque (Ardennes, Massif armoricain, Montagne Noire).",
+      "ranges": [
+        { "from": 538.8, "to": 252, "weight": 1 },
+        { "from": 252, "to": 201.4, "weight": 0.5 },
+        { "from": 201.4, "to": 145, "weight": 0.9 },
+        { "from": 145, "to": 66, "weight": 0.5 },
+        { "from": 66, "to": 0, "weight": 0.2 }
+      ],
+      "periodText": "Cambrien → actuel, apogée au Paléozoïque et au Jurassique",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "calcaire": 1, "marne": 0.9, "schiste": 0.8, "argile": 0.6, "gres": 0.6, "craie": 0.5, "sable": 0.3, "dolomie": 0.3, "conglomerat": 0.2, "silice": 0.2, "falun": 0.2, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["brachiopod", "terebratul", "rhynchonell", "spirifer", "productus", "zeilleri"],
+      "rocks": "Calcaires et marnes du Jurassique, schistes et calcaires du Dévonien et du Carbonifère.",
+      "identification": [
+        "Deux valves de tailles différentes ; la plus grande porte souvent un crochet percé (foramen).",
+        "Chaque valve est symétrique gauche/droite (contrairement aux bivalves).",
+        "Plis en zigzag sur la commissure chez les rhynchonelles."
+      ],
+      "tools": ["Marteau de géologue", "Burin", "Loupe ×10", "Sachets étiquetés"]
+    },
+    {
+      "id": "trilobites",
+      "name": "Trilobites",
+      "color": "#7f8c8d",
+      "taxon": { "pbdb": "Trilobita", "gbif": ["Trilobita"] },
+      "summary": "Arthropodes marins du Paléozoïque, à corps divisé en trois lobes.",
+      "description": "Les trilobites sont des arthropodes marins disparus à la fin du Permien. Leur carapace se divise en trois lobes dans la longueur (un axe et deux plèvres) et en trois parties (céphalon, thorax, pygidium). En France, on les trouve dans les schistes et grès du Cambrien et de l'Ordovicien : Montagne Noire (Hérault), Massif armoricain (Anjou, presqu'île de Crozon, Normandie), Pyrénées.",
+      "ranges": [
+        { "from": 521, "to": 485.4, "weight": 1 },
+        { "from": 485.4, "to": 443.8, "weight": 1 },
+        { "from": 443.8, "to": 419.2, "weight": 0.7 },
+        { "from": 419.2, "to": 358.9, "weight": 0.8 },
+        { "from": 358.9, "to": 298.9, "weight": 0.3 },
+        { "from": 298.9, "to": 251.9, "weight": 0.1 }
+      ],
+      "periodText": "Cambrien → Permien (521 à 252 Ma), surtout Cambrien et Ordovicien",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "schiste": 1, "argile": 0.7, "calcaire": 0.7, "gres": 0.6, "marne": 0.6, "silice": 0.3, "conglomerat": 0.1, "dolomie": 0.2, "sable": 0.1, "craie": 0, "falun": 0, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["trilobit", "calymen", "ogygin", "phacop", "paradoxid", "asaphid"],
+      "rocks": "Schistes ardoisiers, pélites et grès du Cambrien et de l'Ordovicien, calcaires du Dévonien.",
+      "identification": [
+        "Corps ovale à trois lobes longitudinaux.",
+        "Tête (céphalon) en demi-lune, souvent avec yeux à facettes.",
+        "Souvent fragmentés : pygidium (queue) ou céphalon isolés."
+      ],
+      "tools": ["Marteau à pointe pour fendre les schistes", "Burin plat", "Lunettes de protection", "Gants", "Loupe ×10"]
+    },
+    {
+      "id": "requins",
+      "name": "Dents de requin",
+      "color": "#2c3e50",
+      "taxon": { "pbdb": "Elasmobranchii", "gbif": ["Elasmobranchii"] },
+      "summary": "Dents émaillées de requins et de raies, fréquentes dans les sables marins.",
+      "description": "Le squelette cartilagineux des requins se fossilise mal, mais leurs dents, remplacées en permanence, sont très abondantes. Elles se trouvent dans les sables et faluns marins du Cénozoïque (Bassin parisien, Touraine, Anjou, Aquitaine, Provence) et dans la craie et les sables verts du Crétacé.",
+      "ranges": [
+        { "from": 201.4, "to": 145, "weight": 0.4 },
+        { "from": 145, "to": 66, "weight": 0.8 },
+        { "from": 66, "to": 23.03, "weight": 1 },
+        { "from": 23.03, "to": 2.58, "weight": 1 },
+        { "from": 2.58, "to": 0, "weight": 0.1 }
+      ],
+      "periodText": "Dévonien → actuel ; en France surtout Crétacé et Cénozoïque",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "falun": 1, "sable": 1, "craie": 0.7, "marne": 0.6, "argile": 0.6, "gres": 0.5, "calcaire": 0.4, "conglomerat": 0.4, "silice": 0.2, "schiste": 0.1, "dolomie": 0.1, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["squale", "requin", "selacien", "dents de poisson", "odontaspis", "carcharo", "otodus", "lamna"],
+      "rocks": "Faluns et sables marins (Éocène, Miocène), craie, sables verts de l'Albien.",
+      "identification": [
+        "Couronne triangulaire ou en poignard, émail brillant (gris, noir, brun).",
+        "Racine en deux branches (« moustache ») souvent visible.",
+        "Tamiser les sables au tamis fin pour les petites dents."
+      ],
+      "tools": ["Tamis (mailles 1 à 5 mm)", "Seau", "Pince fine", "Petites boîtes ou tubes", "Loupe ×10"]
+    },
+    {
+      "id": "poissons",
+      "name": "Poissons",
+      "color": "#2980b9",
+      "taxon": {
+        "pbdb": "Actinopterygii",
+        "gbif": ["Pycnodontiformes", "Lepisosteiformes", "Semionotiformes", "Amiiformes", "Pachycormiformes", "Aspidorhynchiformes", "Ichthyodectiformes", "Palaeonisciformes", "Perciformes", "Clupeiformes", "Elopiformes", "Tetraodontiformes", "Pholidophoriformes", "Leptolepidiformes"]
+      },
+      "summary": "Squelettes, écailles et dents de poissons osseux.",
+      "description": "Les poissons entiers ne se conservent que dans des milieux calmes et pauvres en oxygène : schistes bitumineux du Permien (Autunois), schistes du Toarcien, calcaires lithographiques du Kimméridgien (Cerin, Ain), lagunes et lacs du Paléogène. Ailleurs, on trouve des écailles et dents isolées (Lepidotes, pycnodontes).",
+      "ranges": [
+        { "from": 419.2, "to": 358.9, "weight": 0.4 },
+        { "from": 358.9, "to": 298.9, "weight": 0.5 },
+        { "from": 298.9, "to": 251.9, "weight": 0.8 },
+        { "from": 251.9, "to": 201.4, "weight": 0.4 },
+        { "from": 201.4, "to": 145, "weight": 0.8 },
+        { "from": 145, "to": 66, "weight": 0.6 },
+        { "from": 66, "to": 23.03, "weight": 0.7 },
+        { "from": 23.03, "to": 2.58, "weight": 0.6 }
+      ],
+      "periodText": "Dévonien → actuel ; gisements célèbres au Permien, Jurassique et Paléogène",
+      "env": { "marin": 1, "continental": 0.8 },
+      "lith": { "schiste": 1, "marne": 0.8, "calcaire": 0.6, "argile": 0.6, "charbon": 0.5, "sable": 0.4, "falun": 0.4, "craie": 0.4, "gres": 0.3, "evaporite": 0.2, "tuf": 0.2, "dolomie": 0.1, "conglomerat": 0.1, "silice": 0.1 },
+      "keywords": ["poisson", "lepidot", "pycnodont", "ichthyolith", "calcaires lithographiques", "schistes bitumineux"],
+      "rocks": "Schistes bitumineux, calcaires lithographiques en plaquettes, marnes laminées, sables marins (dents).",
+      "identification": [
+        "Écailles losangiques brillantes (ganoïdes) ou rondes.",
+        "Dents en bouton (pycnodontes) ou en crochet.",
+        "Squelette articulé visible en fendant les plaquettes."
+      ],
+      "tools": ["Couteau ou burin plat pour fendre les plaquettes", "Pinceau", "Vernis de consolidation réversible", "Papier journal"]
+    },
+    {
+      "id": "bivalves",
+      "name": "Bivalves",
+      "color": "#27ae60",
+      "taxon": { "pbdb": "Bivalvia", "gbif": ["Bivalvia"] },
+      "summary": "Huîtres, gryphées, pectens, trigonies : coquilles à deux valves symétriques entre elles.",
+      "description": "Les bivalves (lamellibranches) sont parmi les fossiles les plus communs : gryphées du Lias, huîtres du Crétacé et du Miocène, pectens des faluns, trigonies du Jurassique, rudistes récifaux du Crétacé (Provence, Corbières). On les trouve dans presque tous les terrains sédimentaires marins, parfois en eau douce.",
+      "ranges": [
+        { "from": 485.4, "to": 251.9, "weight": 0.3 },
+        { "from": 251.9, "to": 201.4, "weight": 0.6 },
+        { "from": 201.4, "to": 145, "weight": 1 },
+        { "from": 145, "to": 66, "weight": 1 },
+        { "from": 66, "to": 23.03, "weight": 1 },
+        { "from": 23.03, "to": 2.58, "weight": 1 },
+        { "from": 2.58, "to": 0, "weight": 0.4 }
+      ],
+      "periodText": "Cambrien → actuel, très abondants du Jurassique à nos jours",
+      "env": { "marin": 1, "continental": 0.4 },
+      "lith": { "falun": 1, "marne": 1, "calcaire": 0.9, "sable": 0.9, "argile": 0.8, "craie": 0.6, "gres": 0.6, "schiste": 0.4, "conglomerat": 0.3, "dolomie": 0.3, "silice": 0.3, "tuf": 0.2, "evaporite": 0.1, "charbon": 0.1 },
+      "keywords": ["huitre", "gryphe", "exogyr", "lamellibranch", "bivalve", "pecten", "ostrea", "trigoni", "rudiste", "inoceram", "lumachell", "cardium"],
+      "rocks": "Faluns, marnes, calcaires et sables marins de toutes les époques ; lumachelles.",
+      "identification": [
+        "Deux valves généralement symétriques l'une de l'autre (miroir).",
+        "Charnière dentée ; empreintes musculaires à l'intérieur.",
+        "Les gryphées ont une valve très bombée et recourbée."
+      ],
+      "tools": ["Pinceau et grattoir", "Petit marteau", "Tamis pour les faluns", "Boîtes"]
+    },
+    {
+      "id": "gasteropodes",
+      "name": "Gastéropodes",
+      "color": "#e67e22",
+      "taxon": { "pbdb": "Gastropoda", "gbif": ["Gastropoda"] },
+      "summary": "Escargots marins et d'eau douce à coquille enroulée en hélice.",
+      "description": "Les gastéropodes ont une coquille d'une seule pièce enroulée en hélice. Ils sont spectaculaires dans les sables et calcaires du Lutétien du Bassin parisien (Campanile giganteum), les faluns miocènes de Touraine et d'Aquitaine, et les calcaires lacustres à planorbes et limnées.",
+      "ranges": [
+        { "from": 485.4, "to": 251.9, "weight": 0.3 },
+        { "from": 251.9, "to": 201.4, "weight": 0.4 },
+        { "from": 201.4, "to": 145, "weight": 0.7 },
+        { "from": 145, "to": 66, "weight": 0.7 },
+        { "from": 66, "to": 23.03, "weight": 1 },
+        { "from": 23.03, "to": 2.58, "weight": 1 },
+        { "from": 2.58, "to": 0, "weight": 0.4 }
+      ],
+      "periodText": "Cambrien → actuel, très abondants au Cénozoïque",
+      "env": { "marin": 1, "continental": 0.6 },
+      "lith": { "falun": 1, "sable": 1, "calcaire": 0.8, "marne": 0.8, "argile": 0.7, "gres": 0.5, "craie": 0.4, "tuf": 0.4, "schiste": 0.2, "conglomerat": 0.2, "dolomie": 0.2, "silice": 0.3, "evaporite": 0.1, "charbon": 0.1 },
+      "keywords": ["gasteropod", "cerith", "potamid", "planorb", "limnee", "natice", "turritell", "nerine", "hydrobi", "campanile"],
+      "rocks": "Faluns, sables et calcaires grossiers du Cénozoïque, calcaires lacustres, marnes.",
+      "identification": [
+        "Coquille d'une seule pièce enroulée en spirale conique (hélice).",
+        "Ouverture (péristome) souvent conservée ; parfois seul le moule interne subsiste.",
+        "Ne pas confondre avec une ammonite (spirale plane)."
+      ],
+      "tools": ["Tamis", "Pinceau", "Pince souple", "Boîtes rembourrées"]
+    },
+    {
+      "id": "nummulites",
+      "name": "Nummulites",
+      "color": "#b7950b",
+      "taxon": { "pbdb": "Nummulitidae", "gbif": ["Nummulitidae"] },
+      "summary": "Grands foraminifères en forme de pièce de monnaie, typiques de l'Éocène.",
+      "description": "Les nummulites sont des organismes unicellulaires (foraminifères) qui construisaient une coquille calcaire discoïde, de quelques millimètres à plusieurs centimètres. Elles forment des calcaires entiers à l'Éocène : Alpes du Sud, Pyrénées, Corbières, côte basque (Biarritz), Cotentin.",
+      "ranges": [
+        { "from": 61.6, "to": 56, "weight": 0.4 },
+        { "from": 56, "to": 33.9, "weight": 1 },
+        { "from": 33.9, "to": 27.8, "weight": 0.5 }
+      ],
+      "periodText": "Paléocène → Oligocène (60 à 28 Ma), apogée à l'Éocène",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "calcaire": 1, "marne": 0.8, "gres": 0.6, "sable": 0.5, "argile": 0.4, "conglomerat": 0.3, "craie": 0.1, "schiste": 0.2, "falun": 0.3, "dolomie": 0.1, "silice": 0.1, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["nummulit", "assilin", "discocyclin", "orthophragmin"],
+      "rocks": "Calcaires et grès nummulitiques de l'Éocène, marnes bleues.",
+      "identification": [
+        "Disque lenticulaire de 2 mm à 5 cm, comme une pièce de monnaie.",
+        "Cassé en deux, montre une spirale de très nombreuses petites loges.",
+        "Souvent en masse, serrés les uns contre les autres."
+      ],
+      "tools": ["Loupe ×10 à ×20", "Petit marteau", "Sachets"]
+    },
+    {
+      "id": "crinoides",
+      "name": "Crinoïdes",
+      "color": "#a04000",
+      "taxon": { "pbdb": "Crinoidea", "gbif": ["Crinoidea"] },
+      "summary": "« Lys de mer » : échinodermes fixés dont les tiges donnent les entroques.",
+      "description": "Les crinoïdes sont des échinodermes fixés au fond par une longue tige articulée. À leur mort, la tige se désarticule en petits disques (entroques) qui peuvent former des calcaires entiers (« calcaires à entroques » du Bajocien de Bourgogne, Muschelkalk de Lorraine). Les calices complets sont rares.",
+      "ranges": [
+        { "from": 485.4, "to": 358.9, "weight": 0.9 },
+        { "from": 358.9, "to": 298.9, "weight": 1 },
+        { "from": 298.9, "to": 251.9, "weight": 0.6 },
+        { "from": 251.9, "to": 201.4, "weight": 0.6 },
+        { "from": 201.4, "to": 145, "weight": 0.9 },
+        { "from": 145, "to": 66, "weight": 0.4 },
+        { "from": 66, "to": 0, "weight": 0.1 }
+      ],
+      "periodText": "Ordovicien → actuel, très abondants au Paléozoïque et au Jurassique",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "calcaire": 1, "marne": 0.7, "schiste": 0.6, "argile": 0.5, "craie": 0.4, "dolomie": 0.4, "gres": 0.3, "silice": 0.2, "sable": 0.2, "conglomerat": 0.1, "falun": 0.1, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["entroque", "crinoid", "pentacrin", "encrin"],
+      "rocks": "Calcaires à entroques (Bajocien, Muschelkalk), calcaires et schistes du Dévonien et du Carbonifère.",
+      "identification": [
+        "Petits disques ou étoiles à cinq branches (articles de tige), percés au centre.",
+        "Cassure brillante de calcite (chaque article est un monocristal).",
+        "Tiges entières ou calices en forme de tulipe, plus rares."
+      ],
+      "tools": ["Loupe ×10", "Petit marteau", "Pinceau"]
+    },
+    {
+      "id": "coraux",
+      "name": "Coraux",
+      "color": "#e84393",
+      "taxon": { "pbdb": "Anthozoa", "gbif": ["Anthozoa"] },
+      "summary": "Polypiers solitaires ou coloniaux, bâtisseurs de récifs.",
+      "description": "Les coraux fossiles (polypiers) apparaissent comme des cornets cloisonnés (coraux solitaires) ou des colonies en nid d'abeille. Coraux rugueux et tabulés du Dévonien (Ardennes, Montagne Noire), récifs de l'Oxfordien (Lorraine, Jura, Charentes), polypiers des calcaires urgoniens du Crétacé.",
+      "ranges": [
+        { "from": 485.4, "to": 419.2, "weight": 0.7 },
+        { "from": 419.2, "to": 358.9, "weight": 1 },
+        { "from": 358.9, "to": 251.9, "weight": 0.7 },
+        { "from": 251.9, "to": 201.4, "weight": 0.4 },
+        { "from": 201.4, "to": 145, "weight": 0.9 },
+        { "from": 145, "to": 66, "weight": 0.6 },
+        { "from": 66, "to": 23.03, "weight": 0.6 },
+        { "from": 23.03, "to": 2.58, "weight": 0.5 },
+        { "from": 2.58, "to": 0, "weight": 0.1 }
+      ],
+      "periodText": "Ordovicien → actuel ; récifs au Dévonien, au Jurassique supérieur et au Crétacé",
+      "env": { "marin": 1, "continental": 0 },
+      "lith": { "calcaire": 1, "marne": 0.7, "falun": 0.5, "dolomie": 0.4, "schiste": 0.4, "argile": 0.4, "craie": 0.3, "gres": 0.2, "sable": 0.3, "silice": 0.2, "conglomerat": 0.1, "tuf": 0, "evaporite": 0, "charbon": 0 },
+      "keywords": ["polypier", "coralli", "corail", "coraux", "recif", "madrepor"],
+      "rocks": "Calcaires récifaux (Oxfordien, Urgonien), calcaires et schistes dévoniens, marnes à polypiers.",
+      "identification": [
+        "Cloisons rayonnantes (septes) dans un calice en cornet ou en étoile.",
+        "Colonies massives en nid d'abeille ou en branches.",
+        "Souvent silicifiés et dégagés naturellement par l'érosion."
+      ],
+      "tools": ["Marteau de géologue", "Burin", "Lunettes de protection", "Loupe ×10"]
+    },
+    {
+      "id": "plantes",
+      "name": "Plantes fossiles",
+      "color": "#1e8449",
+      "taxon": { "pbdb": "Plantae", "gbif": ["Plantae"] },
+      "summary": "Empreintes de fougères, prêles, troncs et feuilles, surtout du Carbonifère.",
+      "description": "Les plantes fossiles se conservent surtout en milieu continental : forêts houillères du Carbonifère (bassins du Nord-Pas-de-Calais, de Lorraine, de Saint-Étienne, de Commentry), schistes du Permien, Grès à Voltzia du Trias vosgien, travertins et lignites du Cénozoïque. Les terrils des anciennes mines livrent souvent des empreintes de fougères.",
+      "ranges": [
+        { "from": 419.2, "to": 358.9, "weight": 0.4 },
+        { "from": 358.9, "to": 298.9, "weight": 1 },
+        { "from": 298.9, "to": 251.9, "weight": 0.9 },
+        { "from": 251.9, "to": 201.4, "weight": 0.5 },
+        { "from": 201.4, "to": 145, "weight": 0.4 },
+        { "from": 145, "to": 66, "weight": 0.4 },
+        { "from": 66, "to": 23.03, "weight": 0.6 },
+        { "from": 23.03, "to": 2.58, "weight": 0.6 },
+        { "from": 2.58, "to": 0, "weight": 0.3 }
+      ],
+      "periodText": "Silurien → actuel ; apogée des gisements au Carbonifère (forêts houillères)",
+      "env": { "marin": 0.25, "continental": 1 },
+      "lith": { "charbon": 1, "schiste": 1, "tuf": 0.9, "gres": 0.8, "argile": 0.8, "marne": 0.6, "sable": 0.4, "calcaire": 0.3, "silice": 0.4, "conglomerat": 0.3, "evaporite": 0.1, "craie": 0.05, "dolomie": 0.1, "falun": 0.1 },
+      "keywords": ["vegetaux", "plantes", "flore", "houill", "lignit", "fougere", "bois fossile", "bois silicifie", "troncs", "voltzia"],
+      "rocks": "Schistes et grès houillers, lignites, travertins, argiles lacustres.",
+      "identification": [
+        "Empreintes noires ou brunes de feuilles, frondes de fougères, écorces à motifs (Lepidodendron, Sigillaria).",
+        "Bois silicifié : structure fibreuse et cernes visibles.",
+        "Fendre délicatement les schistes le long des feuillets."
+      ],
+      "tools": ["Burin plat", "Marteau léger", "Papier journal", "Gants", "Loupe ×10"]
+    }
+  ]
+}
