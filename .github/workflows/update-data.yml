@@ -30,9 +30,18 @@ jobs:
           path: .cache/charm50/zip
           key: charm50-2019
       - name: Préparation des données
+        # La saisie passe par une variable d'environnement validée : jamais interpolée dans le script.
+        env:
+          DEPTS: ${{ github.event.inputs.depts }}
         run: |
           ARGS="--refresh"
-          if [ -n "${{ github.event.inputs.depts }}" ]; then ARGS="$ARGS --depts=${{ github.event.inputs.depts }}"; fi
+          if [ -n "$DEPTS" ]; then
+            if ! printf '%s' "$DEPTS" | grep -Eq '^(all|[0-9AB]{2,3}(,[0-9AB]{2,3})*)$'; then
+              echo "Départements invalides : $DEPTS" >&2
+              exit 1
+            fi
+            ARGS="$ARGS --depts=$DEPTS"
+          fi
           rm -rf .cache/geology
           node scripts/all.ts $ARGS
       - run: npm test
