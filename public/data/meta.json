@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
   "departements": [
     "04",
     "12",
@@ -27,31 +27,31 @@
     "95"
   ],
   "counts": {
-    "pbdb": 35069,
+    "pbdb": 35102,
     "gbif": 47148,
-    "sites": 16828,
+    "sites": 16888,
     "byType": {
-      "occurrence": 4908,
-      "carriere": 4689,
+      "occurrence": 4916,
+      "carriere": 4699,
       "paleo": 80,
-      "carriere_abandonnee": 431,
-      "falaise": 3033,
+      "carriere_abandonnee": 443,
+      "falaise": 3063,
       "affleurement": 43,
       "inpg": 3644
     },
     "zones": 3051,
-    "protected": 426,
+    "protected": 433,
     "favorable": {
       "ammonites": 562,
       "belemnites": 549,
       "oursins": 520,
-      "brachiopodes": 735,
+      "brachiopodes": 736,
       "trilobites": 139,
       "requins": 335,
       "poissons": 150,
       "bivalves": 1096,
-      "gasteropodes": 688,
-      "nummulites": 160,
+      "gasteropodes": 689,
+      "nummulites": 159,
       "crinoides": 414,
       "coraux": 516,
       "plantes": 217
