@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2027-01-01",
   "departements": [
     "04",
     "12",
@@ -29,14 +29,14 @@
   "counts": {
     "pbdb": 35102,
     "gbif": 47148,
-    "sites": 16888,
+    "sites": 16914,
     "byType": {
       "occurrence": 4916,
-      "carriere": 4699,
+      "carriere": 4692,
       "paleo": 80,
-      "carriere_abandonnee": 443,
-      "falaise": 3063,
-      "affleurement": 43,
+      "carriere_abandonnee": 447,
+      "falaise": 3089,
+      "affleurement": 46,
       "inpg": 3644
     },
     "zones": 3051,
